@@ -1,0 +1,11 @@
+# Protect live SMTP and database credentials
+config.php
+
+# Ignore uploaded motorist IDs, CORs, and OR/CR files
+uploads/permits/*
+!uploads/permits/.gitkeep
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+*.log 
